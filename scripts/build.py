@@ -5,6 +5,7 @@ ROOT = Path(__file__).resolve().parents[1] / "public"
 
 NAV = [
     ("catalog/", "Каталог"),
+    ("stoleshnitsy/", "Столешницы"),
     ("projects-design/", "Работы"),
     ("#etaps", "Как заказать"),
     ("#contacts", "Контакты"),
@@ -92,7 +93,7 @@ CATEGORIES = [
         "short": "Под размер из ЛДСП и МДФ",
         "image": "images/works/kitchen-white-gold.jpg",
         "wide": True,
-        "text": "Кухни под заказ от производителя в Барнауле. Считаем ваш проект, помогаем с дизайном, изготавливаем за 7–60 дней и при необходимости устанавливаем. Фасады ЛДСП и МДФ, столешницы Скиф или искусственный камень.",
+        "text": "Кухни под заказ от производителя в Барнауле. Считаем ваш проект, помогаем с дизайном, изготавливаем за 7–60 дней и при необходимости устанавливаем. Фасады ЛДСП и МДФ, столешницы из искусственного камня Hanex и Staron.",
         "gallery": [
             "images/works/kitchen-white-gold.jpg",
             "images/works/kitchen-white-gold-2.jpg",
@@ -101,6 +102,24 @@ CATEGORIES = [
             "images/works/kitchen-display-glass.jpg",
             "images/works/kitchen-detail-gold.jpg",
         ],
+    },
+    {
+        "slug": "stoleshnitsy/",
+        "title": "Столешницы и подоконники",
+        "short": "Искусственный камень Hanex и Staron",
+        "image": "images/stone/kitchen-run.jpg",
+        "wide": False,
+        "text": "Столешницы и подоконники из искусственного акрилового камня. Работаем с марками Hanex Hyundai и Samsung Staron. Делаем под размер кухни, ванной или окна.",
+        "gallery": [
+            "images/stone/kitchen-run.jpg",
+            "images/stone/kitchen-island.jpg",
+            "images/stone/kitchen-aisle.jpg",
+            "images/stone/kitchen-window.jpg",
+            "images/stone/sink.jpg",
+            "images/stone/sockets-open.jpg",
+            "images/stone/sockets-closed.jpg",
+        ],
+        "stone": True,
     },
     {
         "slug": "losets/",
@@ -238,8 +257,8 @@ def lead_form(lead="Хочу рассчитать мебель", extra_field=Fal
 
 HEADER = """    <header class="header">
       <div class="wrap header__inner">
-        <a class="logo" href="/" aria-label="Алтай Мебель Про">
-          <img src="/images/logo.png" alt="Алтай Мебель Про">
+        <a class="logo" href="/" aria-label="Студия дизайна Мебель Pro">
+          <img src="/images/logo.png" alt="Студия дизайна Мебель Pro">
         </a>
         <nav class="nav">
           {nav}
@@ -255,8 +274,8 @@ HEADER = """    <header class="header">
 FOOTER = """    <footer class="footer">
       <div class="wrap footer__grid">
         <div>
-          <a class="logo" href="/"><img src="/images/logo.png" alt="Алтай Мебель Про"></a>
-          <p>Кухни и корпусная мебель на заказ. Барнаул, Матросова 9И.</p>
+          <a class="logo" href="/"><img src="/images/logo.png" alt="Студия дизайна Мебель Pro"></a>
+          <p>Кухни, корпусная мебель и изделия из искусственного камня. Барнаул, Матросова 9И.</p>
         </div>
         <div>
           <p><a href="tel:+79646034143">+7 964 603-41-43</a></p>
@@ -265,12 +284,13 @@ FOOTER = """    <footer class="footer">
         </div>
         <div>
           <p><a href="/catalog/">Каталог</a></p>
+          <p><a href="/stoleshnitsy/">Столешницы и подоконники</a></p>
           <p><a href="/projects-design/">Работы</a></p>
           <p><a href="/oplata/">Оплата и рассрочка</a></p>
           <p><a href="/delivery/">Доставка</a></p>
         </div>
       </div>
-      <div class="wrap"><small>© Алтай Мебель Про</small></div>
+      <div class="wrap"><small>© Мебель Pro</small></div>
     </footer>
     <a class="float-wa" href="https://wa.me/79646034143?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5.%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%80%D0%B0%D1%81%D1%81%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82." target="_blank" rel="noopener" aria-label="WhatsApp">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 2.1 16.7L1 23l6.5-1.1A11 11 0 0 0 20.5 3.5zm-8.5 17a9 9 0 0 1-4.6-1.3l-.3-.2-3.8.6.6-3.7-.2-.3A9 9 0 1 1 12 20.5zm5-6.7c-.3-.1-1.6-.8-1.8-.9s-.4-.1-.6.1-.7.9-.8 1-.3.2-.6.1a7.4 7.4 0 0 1-2.2-1.4 8.2 8.2 0 0 1-1.5-1.9c-.2-.3 0-.4.1-.6l.4-.4.1-.3c0-.1 0-.3 0-.4s-.6-1.5-.8-2-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3a2.1 2.1 0 0 0-.7 1.6 3.6 3.6 0 0 0 .8 1.9 8.3 8.3 0 0 0 3.2 2.9 10.7 10.7 0 0 0 3.2 1.1c.4.1.8.1 1.1.1a2.3 2.3 0 0 0 1.5-.7 1.9 1.9 0 0 0 .4-1.3c0-.1 0-.2-.2-.3z"/></svg>
@@ -307,7 +327,7 @@ def page(title, description, body, active="", og="images/works/kitchen-white-gol
   {{
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "name": "Алтай Мебель Про",
+    "name": "Мебель Pro",
     "url": "https://altaimebel.pro",
     "telephone": "+79646034143",
     "email": "Papin.am@mail.ru",
@@ -376,14 +396,18 @@ def homepage():
         for name, hint in DECORS
     )
     # Homepage shows main categories only — less clutter
-    home_cards = [c for c in cards if "/children/" not in c and "/bathroom/" not in c and "/commercial/" not in c]
+    home_cards = [
+        c
+        for c in cards
+        if "/children/" not in c and "/bathroom/" not in c and "/commercial/" not in c
+    ]
     body = f"""
     <section class="hero">
       <div class="wrap hero__layout">
         <div class="hero__copy">
-          <p class="hero__brand">Алтай Мебель Про</p>
+          <p class="hero__brand"><span>Студия дизайна</span>Мебель Pro</p>
           <h1>Кухни и мебель на заказ в Барнауле</h1>
-          <p>Свой цех. Делаем под ваши размеры из ЛДСП и МДФ — с замером, договором и гарантией 3 года.</p>
+          <p>Свой цех. Делаем под ваши размеры из ЛДСП и МДФ, столешницы и подоконники — из искусственного камня.</p>
           <div class="hero__actions">
             <a class="btn btn--gold" href="#project">Рассчитать проект</a>
             <a class="btn btn--ghost" href="#" data-open="modal-call">Бесплатный замер</a>
@@ -490,8 +514,8 @@ def homepage():
     </section>
 """
     return page(
-        "Кухни и мебель на заказ в Барнауле — Алтай Мебель Про",
-        "Кухни, шкафы и корпусная мебель на заказ в Барнауле от производителя. ЛДСП и МДФ, бесплатный замер, гарантия 3 года, рассрочка.",
+        "Кухни и мебель на заказ в Барнауле — Мебель Pro",
+        "Кухни, шкафы и корпусная мебель на заказ в Барнауле. Столешницы и подоконники из искусственного камня Hanex и Staron. Бесплатный замер, гарантия 3 года.",
         body,
         "/",
     )
@@ -515,7 +539,7 @@ def catalog_page():
       <div class="wrap">
         <p class="crumbs"><a href="/">Главная</a> / Каталог</p>
         <h1>Каталог</h1>
-        <p>Кухни, шкафы и корпусная мебель на заказ в Барнауле.</p>
+        <p>Кухни, шкафы, корпусная мебель, столешницы и подоконники на заказ в Барнауле.</p>
         <p><a class="btn btn--gold" href="#" data-open="modal-call">Рассчитать проект</a></p>
       </div>
     </section>
@@ -526,10 +550,117 @@ def catalog_page():
     </section>
 """
     return page(
-        "Каталог мебели на заказ — Алтай Мебель Про",
-        "Каталог: кухни, шкафы-купе, гардеробные, детские, тумбы, ванные и торговая мебель на заказ в Барнауле.",
+        "Каталог мебели на заказ — Мебель Pro",
+        "Каталог: кухни, столешницы и подоконники из искусственного камня, шкафы, детские, тумбы, ванные и торговая мебель на заказ в Барнауле.",
         body,
         "catalog",
+    )
+
+
+def stone_page():
+    photos = [
+        ("images/stone/kitchen-run.jpg", "Белая кухня со столешницей из искусственного камня"),
+        ("images/stone/kitchen-island.jpg", "Столешница и остров из искусственного камня"),
+        ("images/stone/kitchen-aisle.jpg", "Кухня с каменной столешницей"),
+        ("images/stone/kitchen-window.jpg", "Столешница у окна"),
+        ("images/stone/sink.jpg", "Интегрированная мойка в столешнице"),
+        ("images/stone/sockets-open.jpg", "Встроенный блок розеток в столешнице"),
+        ("images/stone/sockets-closed.jpg", "Столешница с закрытым блоком розеток"),
+    ]
+    gallery = "\n".join(
+        f"""        <figure class="stone-shot">
+          <img src="{href(src)}" alt="{alt}">
+          <figcaption>{alt}</figcaption>
+        </figure>"""
+        for src, alt in photos
+    )
+    body = f"""
+    <section class="page-hero page-hero--stone">
+      <div class="wrap stone-hero">
+        <div>
+          <p class="crumbs"><a href="/">Главная</a> / <a href="/catalog/">Каталог</a> / Столешницы и подоконники</p>
+          <h1>Столешницы и подоконники из искусственного камня</h1>
+          <p>Делаем на заказ в Барнауле: столешницы для кухни и ванной, подоконники. Работаем с искусственным камнем Hanex Hyundai и Samsung Staron.</p>
+          <div class="hero__actions">
+            <a class="btn btn--gold" href="#" data-open="modal-call">Рассчитать</a>
+            <a class="btn btn--ghost" href="https://wa.me/79646034143?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D1%8E%D1%82%20%D1%81%D1%82%D0%BE%D0%BB%D0%B5%D1%88%D0%BD%D0%B8%D1%86%D1%8B%20%D0%B8%D0%B7%20%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BA%D0%B0%D0%BC%D0%BD%D1%8F.">Написать в WhatsApp</a>
+          </div>
+        </div>
+        <img src="/images/stone/kitchen-run.jpg" alt="Столешница из искусственного камня">
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Что изготавливаем</h2>
+        </div>
+        <div class="stone-grid">
+          <article class="stone-card">
+            <h3>Столешницы</h3>
+            <p>Прямые, угловые и с островом. Можно сделать интегрированную мойку, пристеночный бортик и вырезы под варочную панель и розетки.</p>
+          </article>
+          <article class="stone-card">
+            <h3>Подоконники</h3>
+            <p>Из того же камня, что и столешница. Считаем по ширине проёма и выносу, подбираем оттенок под интерьер.</p>
+          </article>
+          <article class="stone-card">
+            <h3>Мойки и столешницы для ванной</h3>
+            <p>Столешница под раковину, тумба и зона умывальника. Камень не боится влаги и легко моется.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="wrap stone-about">
+        <div>
+          <h2>Искусственный камень</h2>
+          <p>Акриловый камень прочный, влагостойкий и тёплый на ощупь. Швы почти не видны, поверхность можно отшлифовать, если появятся царапины. Оттенок подбираем по образцам под кухню, ванную или окно.</p>
+        </div>
+        <ul class="stone-brands">
+          <li>
+            <strong>Hanex</strong>
+            <span>Hyundai</span>
+          </li>
+          <li>
+            <strong>Staron</strong>
+            <span>Samsung</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Фото работ</h2>
+        </div>
+        <div class="stone-gallery">
+{gallery}
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper">
+      <div class="wrap">
+        <div class="section__head"><h2>Как заказать</h2></div>
+        <div class="steps">
+          <article class="step"><b>1</b><div><h3>Заявка</h3><p>Пришлите размеры, фото или эскиз. Можно просто описать задачу по телефону.</p></div></article>
+          <article class="step"><b>2</b><div><h3>Расчёт</h3><p>Считаем по материалу, размеру и сложности. Подскажем Hanex или Staron под ваш интерьер.</p></div></article>
+          <article class="step"><b>3</b><div><h3>Замер и договор</h3><p>Бесплатный замер в Барнауле. После согласования фиксируем смету и сроки.</p></div></article>
+          <article class="step"><b>4</b><div><h3>Изготовление и монтаж</h3><p>Делаем изделие, привозим и устанавливаем. Столешницу можно заказать вместе с кухней.</p></div></article>
+        </div>
+        <p style="margin-top:28px"><a class="btn btn--gold" href="#" data-open="modal-call">Рассчитать столешницу</a></p>
+      </div>
+    </section>
+"""
+    return page(
+        "Столешницы и подоконники из искусственного камня — Мебель Pro",
+        "Столешницы и подоконники из искусственного камня Hanex и Staron на заказ в Барнауле. Замер, изготовление и монтаж.",
+        body,
+        "stoleshnitsy",
+        "images/stone/kitchen-run.jpg",
     )
 
 
@@ -558,7 +689,7 @@ def category_page(cat):
     </section>
 """
     return page(
-        f"{cat['title']} на заказ в Барнауле — Алтай Мебель Про",
+        f"{cat['title']} на заказ в Барнауле — Мебель Pro",
         cat["text"],
         body,
         "catalog",
@@ -598,7 +729,7 @@ def projects_page():
 """
     return page(
         "Наши работы — кухни и мебель на заказ в Барнауле",
-        "Портфолио Алтай Мебель Про: кухни, прихожие, шкафы и корпусная мебель на заказ в Барнауле.",
+        "Портфолио Мебель Pro: кухни, прихожие, шкафы и корпусная мебель на заказ в Барнауле.",
         body,
         "projects-design",
         href(PROJECTS[0]["src"]),
@@ -620,7 +751,7 @@ def simple_page(slug, title, intro, content, active):
       </div>
     </section>
 """
-    return page(f"{title} — Алтай Мебель Про", intro, body, active)
+    return page(f"{title} — Мебель Pro", intro, body, active)
 
 
 def write_page(path, html):
@@ -669,6 +800,8 @@ def main():
     for cat in CATEGORIES:
         if cat.get("portfolio"):
             pages[f"{cat['slug'].strip('/')}/index.html"] = projects_page()
+        elif cat.get("stone"):
+            pages[f"{cat['slug'].strip('/')}/index.html"] = stone_page()
         else:
             pages[f"{cat['slug'].strip('/')}/index.html"] = category_page(cat)
 
